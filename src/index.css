@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+:root {
+  --gold: #c4a882;
+  --gold-light: #d4bc9a;
+  --gold-dark: #b09572;
+  --dark: #2c3e50;
+  --dark-nav: #1a2332;
+  --white: #ffffff;
+  --gray-light: #f5f3f0;
+  --shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+  --shadow-hover: 0 8px 30px rgba(0, 0, 0, 0.10);
+  --radius: 16px;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html, body {
+  background: #ffffff;
+}
